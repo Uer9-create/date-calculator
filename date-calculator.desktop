@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Date Calculator
+Comment=Calculate the difference between two dates
+Exec=/usr/local/bin/date-calculator
+Icon=x-office-calendar
+Terminal=false
+Categories=Utility;
+Keywords=date;calendar;days;calculator;
+StartupNotify=true
